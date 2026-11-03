@@ -204,7 +204,7 @@
       item.dataset.topics.split("|").forEach((t) => counts.set(t, (counts.get(t) || 0) + 1));
     });
 
-    const order = ["Generative models", "Uncertainty", "NLP", "Explainable AI", "Data science", "Systems"];
+    const order = ["Generative models", "Multi-objective optimization", "Trustworthy ML", "NLP", "Explainable AI"];
     const topics = [...counts.keys()].sort((a, b) => {
       const ia = order.indexOf(a), ib = order.indexOf(b);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
@@ -245,7 +245,7 @@
      ========================================================================== */
   const sectionsOnHome = [
     ["About", "about"], ["Research", "research"], ["Projects", "projects"],
-    ["Publications", "publications"], ["Experience", "experience"], ["Education", "education"],
+    ["Experience", "experience"], ["Education", "education"],
     ["Awards", "awards"], ["Skills", "skills"], ["Volunteering", "volunteering"], ["Contact", "contact"],
   ];
 

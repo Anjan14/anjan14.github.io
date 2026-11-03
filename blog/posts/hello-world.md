@@ -10,4 +10,4 @@ x = 0.947
 sms_spam_f1_linear_svm = 0.947
 ```
 
-If you work on explainable AI, NLP or the social side of AI, I’d like to hear from you. My email is on the [homepage](../#contact).
+If you work on generative models, NLP, reinforcement learning or multi-objective optimization, I’d like to hear from you. My email is on the [homepage](../#contact).
